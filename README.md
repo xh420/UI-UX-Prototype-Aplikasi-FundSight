@@ -15,4 +15,4 @@ Proyek ini bermula dari perancangan antarmuka (UI/UX) untuk evaluasi Interaksi M
 ## Purwarupa (Prototype)
 Saat ini proyek berada dalam fase desain antarmuka tinggi (*high-fidelity prototype*).
 * **Alat Desain:** Figma
-* **Tautan Prototype Interaktif:** [Masukkan Link Figma Kamu Di Sini]
+* **Tautan Prototype Interaktif:** https://www.figma.com/proto/5k1A6pCZYW6auZRgHWbhQX/FundSight?page-id=0%3A1&node-id=732-1431&viewport=-203%2C-1511%2C3.05&t=qNboT9r6TdRRDp9l-1&scaling=scale-down&content-scaling=fixed
